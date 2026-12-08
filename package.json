@@ -1,0 +1,11 @@
+{
+  "name": "herd-jupiter",
+  "version": "0.1.0",
+  "private": true,
+  "description": "What real Jupiter Perps traders hold in SOL, BTC and ETH: Herd of Top Traders ported to Solana. Read-only.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/herd-lib.test.js tests/liq.test.js && python3 -m unittest discover -s tests -v",
+    "start": "python3 -m http.server -d docs 8000"
+  }
+}

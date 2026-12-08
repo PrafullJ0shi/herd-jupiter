@@ -1,0 +1,8 @@
+work/
+__pycache__/
+*.pyc
+node_modules/
+.env
+secrets/
+*.priv
+.DS_Store
