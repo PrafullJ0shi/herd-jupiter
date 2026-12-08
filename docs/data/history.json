@@ -22,5 +22,29 @@
    "open_long_share_usd": 0.6974,
    "price": 1455.17459871
   }
+ },
+ {
+  "t": 1796734580,
+  "SOL": {
+   "label": "WAIT",
+   "score": 4.4,
+   "herd_long_share_wallets": 0.4828,
+   "open_long_share_usd": 0.8551,
+   "price": 59.84602644
+  },
+  "BTC": {
+   "label": "WAIT",
+   "score": 2.9,
+   "herd_long_share_wallets": 0.3333,
+   "open_long_share_usd": 0.6545,
+   "price": 47603.34266915
+  },
+  "ETH": {
+   "label": "WAIT",
+   "score": 14.6,
+   "herd_long_share_wallets": 0.6,
+   "open_long_share_usd": 0.6974,
+   "price": 1449.25615064
+  }
  }
 ]

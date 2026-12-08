@@ -268,7 +268,9 @@ def main():
         fb = {"read_at": x["gpa_time"], "active_24h": x["active_24h"], "touched_only_in_24h": x["candidates"], "new_wallets": x["new_wallets"], "unknown": x["unknown"],
               "returning": x["active_24h"] - x["new_wallets"] - x["unknown"], "new_open_now": sum(1 for w in nw if w in coll),
               "new_open_usd": round(sum(byw[w] for w in nw)), "new_markets": {m: side_book([(p["owner"], p["side"], p["size"]) for p in op if p["market"] == m and p["owner"] in nw]) for m in MKTS}}
-    out = {"built_at": now, "fresh_blood": fb, "label": "paper / untested, not advice", "universe": universe, "ghost": ghost, "concentration": conc,
+    dp = os.path.join(WORK, "drift-universe.json")
+    drift = json.load(open(dp)) if os.path.exists(dp) else None
+    out = {"built_at": now, "fresh_blood": fb, "drift": drift, "label": "paper / untested, not advice", "universe": universe, "ghost": ghost, "concentration": conc,
            "tiers": tiers, "multi_market": multi, "fresh_60min": fresh60, "fresh_24h": fresh24, "herd_open": herd_open, "persistent_open": pers_open,
            "cascade_all_open": casc_all, "cascade_herd": cascade([p for p in lp if p["owner"] in herd]), "pool": pool,
            "pool_info": {m: {k: pools[m].get(k) for k in ("longUtilizationPercent", "shortUtilizationPercent", "longBorrowRatePercent", "shortBorrowRatePercent", "openFeePercent")} for m in MKTS},

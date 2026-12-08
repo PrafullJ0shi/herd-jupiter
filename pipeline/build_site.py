@@ -61,6 +61,19 @@ def divergence(d):
     return f'<p class="col"><b>Screened traders against the crowd.</b> {E("; ".join(parts))}.</p>' if parts else ""
 
 
+def drift_section(d):
+    x = d.get("drift")
+    if not x: return ""
+    rows = [[k, n(x["markets"][k]["open_wallets"]), f'{n(x["markets"][k]["wallets_long"])} / {n(x["markets"][k]["wallets_short"])}', usd(x["markets"][k]["long_usd"]), usd(x["markets"][k]["short_usd"]),
+             bar(x["markets"][k]["long_share_usd"]) + pct(x["markets"][k]["long_share_usd"])] for k in MKTS]
+    part = "" if x["slices_read"] == 256 else f' This read covers {x["slices_read"]} of 256 slices of the account space, so the counts are partial.'
+    return f'''<section id="drift"><h2>Beyond Jupiter: Drift</h2>
+<p class="col">The same chain read on Drift v2 (<code>dRiftyHA...33UH</code>), Solana's other large perps venue: every <code>User</code> account and the perp positions of every non-idle one, read {ts(d["built_at"])}.{part} Drift is not screened yet, so it does not feed the meter.</p>
+<div class="figs"><div><b>{n(x["wallets_ever"])}</b><span>wallets with a Drift account</span></div><div><b>{n(x["user_accounts"])}</b><span>Drift user accounts (sub-accounts)</span></div><div><b>{n(x["wallets_with_open_perp"])}</b><span>wallets with an open perp position</span></div>{"<div><b>" + n(x["wallets_also_on_jupiter"]) + "</b><span>wallets on both venues</span></div>" if x.get("wallets_also_on_jupiter") is not None else ""}</div>
+{table(["Market", "Open wallets", "Long / short wallets", "Long notional", "Short notional", "Long share of notional"], rows)}
+<p class="note">Notional is base size times the Binance price at read time. Drift's book includes market makers and vaults, which are not separated out here; {n(x["open_positions_other_markets"])} open positions in other Drift markets are not shown.</p></section>'''
+
+
 def fresh_blood(d):
     fb = d.get("fresh_blood")
     if not fb: return '<p class="note">New-versus-returning split not computed for this snapshot.</p>'
@@ -171,6 +184,7 @@ def main():
     S.append(f'''<section id="inputs"><h2>How the call is made</h2><p class="col">Every input, its value and what it is made of. An input with too little data is left out of the average rather than set to zero.</p>
 {table(["Input", "Value", "From"], rows)}
 <p class="note">Capitulation waves (the Capitulation Clock idea: at least three screened traders closing at a loss in one market within 30 minutes) in the 30-day window: {n(cw["count"])}. Not tested for what price did next.</p></section>''')
+    S.append(drift_section(d))
     # ported
     S.append('''<section id="ported"><h2>What was ported from Herd, and what was not</h2>
 <p class="col">The full list, with reasons, is in the <a href="https://github.com/PrafullJ0shi/herd-jupiter#what-was-ported">README</a>. In short: the wallet screen, herd lean, persistence, fresh entries, the meter and its trade plan, crowding, liquidation clusters, capitulation waves, the leaderboard, the history file and the hash-locked call ledger are ported. Funding-rate inputs, the copy-trading backtests, Sweep Radar, Copy-Lag Lab, Leader Graph and Skill Half-Life are not: Jupiter Perps has no funding rate (it charges borrow fees) and no order book, and the trade history read here covers 30 days.</p></section>''')
@@ -193,7 +207,7 @@ def main():
 <p class="kicker">Herd Jupiter</p>
 <h1>What real Jupiter Perps traders hold in SOL, BTC and ETH</h1>
 <p class="col">Herd of Top Traders, ported from Hyperliquid to Jupiter Perps on Solana. It reads every wallet that has ever opened a Jupiter Perps position from the chain, screens out bots, market makers, hedgers and one-off winners, and shows which way the remaining traders lean, how crowded each side is and which side sits closest to liquidation. Read-only: no keys, no wallet connection, no backend.</p>
-<nav><a href="#reading">Reading</a><a href="#herd">Herd</a><a href="#universe">Universe</a><a href="#funnel">Screen</a><a href="#cascade">Squeeze risk</a><a href="#tiers">Tiers</a><a href="#fresh">Fresh entries</a><a href="#board">Leaderboard</a><a href="#inputs">Inputs</a><a href="liq/">Liquidation distance</a><a href="https://github.com/PrafullJ0shi/herd-jupiter">Source</a></nav>
+<nav><a href="#reading">Reading</a><a href="#herd">Herd</a><a href="#universe">Universe</a><a href="#funnel">Screen</a><a href="#cascade">Squeeze risk</a><a href="#tiers">Tiers</a><a href="#fresh">Fresh entries</a><a href="#board">Leaderboard</a><a href="#inputs">Inputs</a><a href="#drift">Drift</a><a href="liq/">Liquidation distance</a><a href="https://github.com/PrafullJ0shi/herd-jupiter">Source</a></nav>
 {body}
 <footer>Data: Jupiter Perpetuals program accounts (Solana mainnet, public RPC), Jupiter Perps API (<code>perps-api.jup.ag</code>), Binance public 1-hour candles. Snapshot files: <a href="data/herd.json">herd.json</a>, <a href="data/history.json">history.json</a>, <a href="data/calls.json">calls.json</a>. Wallets are shown by short address. Not financial advice. Built with AI-assisted coding by Prafull Joshi. <a href="https://github.com/PrafullJ0shi/herd-jupiter">Source, method and tests</a>. Liquidation-distance component from <a href="https://github.com/PrafullJ0shi/liqwatch">liqwatch</a>.</footer>
 </main><script src="herd-lib.js"></script><script src="live.js"></script></body></html>'''
