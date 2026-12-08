@@ -1,0 +1,33 @@
+:root{--paper:#F6F2EA;--ink:#1B1A18;--mut:#5D5A53;--line:#D2CBBC;--acc:#A3123A;--panel:#F6F2EA}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 "Source Serif 4",Georgia,serif}
+main{max-width:1060px;margin:0 auto;padding:36px 20px 72px}
+h1{font:600 40px/1.1 "Source Serif 4",Georgia,serif;margin:0 0 6px;letter-spacing:-.01em}
+h2{font:600 24px/1.2 "Source Serif 4",Georgia,serif;margin:0 0 12px}
+.lede{color:var(--mut);max-width:68ch;margin:0 0 20px}
+.status{font-size:13px;color:var(--mut);margin:0 0 18px}
+section{background:var(--panel);border:0;border-top:1px solid var(--line);border-radius:0;padding:18px;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+label{display:block;font-size:13px;color:var(--mut);margin-bottom:4px}
+input,select,button{width:100%;font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:0;padding:8px}
+input:focus,select:focus,button:focus{outline:2px solid var(--acc);outline-offset:1px}
+button{cursor:pointer;background:var(--acc);border-color:var(--acc);color:#fff;font-weight:700}
+button.ghost{background:var(--paper);color:var(--mut);border-color:var(--line);font-weight:400;width:auto;padding:3px 10px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{text-align:right;padding:9px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+th{color:var(--mut);font-weight:400;font-size:13px}
+.wrap{overflow-x:auto}
+.row{display:flex;gap:12px;align-items:end;flex-wrap:wrap}.row>div{flex:1;min-width:160px}
+.note{color:var(--mut);font-size:13px;margin:10px 0 0}
+.tag{font-size:12px;color:var(--mut);border:1px solid var(--line);border-radius:0;padding:0 5px;margin-left:6px}
+.hi{font-weight:700;color:var(--acc)}.lo{color:var(--mut)}.danger{font-weight:700;text-decoration:underline}
+.banner{border-left:4px solid var(--acc);background:#EDE7DA;padding:8px 12px;margin:0 0 16px;font-size:14px}
+code{font-family:"IBM Plex Mono",monospace;font-size:13px}
+footer{color:var(--mut);font-size:13px}
+td.mono{font-family:"IBM Plex Mono",monospace;font-size:13px}button:disabled{opacity:.5;cursor:wait}
+
+table,label,.note,.status,th,td,input,select,button,.tag,footer{font-family:"IBM Plex Sans",system-ui,sans-serif}
+table{font-size:13px}
+.crumb{font:500 11px/1.4 "IBM Plex Sans",sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);margin:0 0 8px}
+a{color:var(--acc)}

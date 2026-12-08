@@ -1,0 +1,24 @@
+{
+  "note": "One entry of GET https://perps-api.jup.ag/v1/positions?walletAddress=... as returned on 5 Dec 2026 for a public wallet from the weekly top-traders list. Copied as returned except tpslRequests, which was removed.",
+  "position": {
+    "borrowFees": "70457",
+    "borrowFeesUsd": "0.07",
+    "closeFees": "31618290",
+    "closeFeesUsd": "31.62",
+    "collateral": "3975.20",
+    "collateralUsd": "3975199485",
+    "collateralMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "createdTime": 1791797742,
+    "entryPrice": "71.74",
+    "leverage": "13.25",
+    "liquidationPrice": "76.96",
+    "marketMint": "So11111111111111111111111111111111111111112",
+    "markPrice": "55.22",
+    "positionPubkey": "DQ79VV7w8Q9FXDqmS9Q7ESMBzLRZGkYAoqK528gHPfSU",
+    "side": "short",
+    "size": "52697.15",
+    "sizeUsdDelta": "52697148521",
+    "updatedTime": 1796478138,
+    "value": "16046.95"
+  }
+}

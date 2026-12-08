@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Liquidation distance for Jupiter Perps positions | Herd Jupiter</title>
+  <!-- seo -->
+  <meta name="description" content="Free browser tool that shows the liquidation price, live distance and modelled touch probability for Jupiter Perps and other Solana perpetuals positions. Load a wallet read-only. No keys, no backend.">
+  <meta name="author" content="Prafull Joshi">
+  <link rel="canonical" href="https://prafullj0shi.github.io/herd-jupiter/liq/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="liqwatch">
+  <meta property="og:title" content="liqwatch: liquidation distance for Jupiter Perps and Solana perpetuals positions">
+  <meta property="og:description" content="Free browser tool that shows the liquidation price, live distance and modelled touch probability for Jupiter Perps and other Solana perpetuals positions. Load a wallet read-only. No keys, no backend.">
+  <meta property="og:url" content="https://prafullj0shi.github.io/herd-jupiter/liq/">
+  <meta property="og:image" content="https://prafullj0shi.github.io/herd-jupiter/assets/social-preview.png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="liqwatch: liquidation distance for Jupiter Perps and Solana perpetuals positions">
+  <meta name="twitter:description" content="Free browser tool that shows the liquidation price, live distance and modelled touch probability for Jupiter Perps and other Solana perpetuals positions. Load a wallet read-only. No keys, no backend.">
+  <meta name="twitter:image" content="https://prafullj0shi.github.io/herd-jupiter/assets/social-preview.png">
+  <!-- /seo -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main>
+  <p class="crumb"><a href="../">Herd Jupiter</a> / liquidation distance</p>
+  <h1>Liquidation distance</h1>
+  <p class="lede">This page is <a href="https://github.com/PrafullJ0shi/liqwatch">liqwatch</a>, built into Herd Jupiter as its liquidation-distance component.</p>
+  <p class="lede">See how close a perpetuals position is to liquidation, how likely a touch is over the next hour, day and week, and get an alert when the margin gets thin. Paste a Solana wallet address to load its open Jupiter Perps positions, or enter a position by hand. Read-only: no wallet connection, no keys, no backend.</p>
+  <p class="status" id="status">Loading prices...</p>
+  <div class="banner" id="demo" hidden>Sample positions, not a real wallet. Remove <code>?demo</code> from the address to use your own.</div>
+
+  <section>
+    <h2>Watch a Solana wallet</h2>
+    <form id="wf" class="row">
+      <div style="flex:3"><label for="wallet">Solana wallet address (public key)</label><input id="wallet" autocomplete="off" spellcheck="false" placeholder="e.g. 9WzDXwBb..."></div>
+      <div><label>&nbsp;</label><button type="submit">Load Jupiter Perps positions</button></div>
+    </form>
+    <p class="note" id="wmsg">Reads <code>perps-api.jup.ag</code> directly from your browser. The liquidation price shown for these positions is the one Jupiter reports.</p>
+  </section>
+
+  <section>
+    <h2>Positions</h2>
+    <div class="wrap"><table id="t">
+      <thead><tr><th>Position</th><th>Price</th><th>Liq. price</th><th>Distance</th><th>PnL (USD)</th><th>Touch 1h</th><th>Touch 24h</th><th>Touch 7d</th><th></th></tr></thead>
+      <tbody></tbody>
+    </table></div>
+    <p class="note" id="empty">No positions yet. Load a wallet above or add one below.</p>
+    <div class="row" style="margin-top:12px"><div><button class="ghost" id="notify" type="button">Enable browser alerts</button></div></div>
+    <p class="note">"Touch" is the modelled probability that price reaches the liquidation price at any moment inside that window, for a driftless random walk with the last 24 hours of realised volatility (5-minute CoinGecko data). Real markets gap and change volatility, so treat it as a rough guide, not a forecast.</p>
+  </section>
+
+  <section>
+    <h2>Nearest to liquidation among this week's top traders</h2>
+    <p class="note">Reads this week's Jupiter Perps top-traders lists (by PnL and by volume, for SOL, BTC and ETH), then the open positions of each of those public wallets, and sorts them by distance to the liquidation price Jupiter reports. It shows where large, active traders would be forced out.</p>
+    <div class="row"><div><button type="button" id="scan">Scan top-trader wallets</button></div></div>
+    <p class="note" id="bmsg"></p>
+    <div class="wrap"><table id="bd"><thead><tr><th>Wallet</th><th>Position</th><th>Size (USD)</th><th>Leverage</th><th>Price</th><th>Liq. price</th><th>Distance</th><th></th></tr></thead><tbody></tbody></table></div>
+  </section>
+
+  <section>
+    <h2>Add a position by hand</h2>
+    <form id="f" class="grid">
+      <div><label for="mkt">Market</label><select id="mkt"></select></div>
+      <div><label for="side">Side</label><select id="side"><option value="long">Long</option><option value="short">Short</option></select></div>
+      <div><label for="entry">Entry price (USD)</label><input id="entry" type="number" step="any" min="0" required></div>
+      <div><label for="size">Size (USD notional)</label><input id="size" type="number" step="any" min="0" required></div>
+      <div><label for="coll">Collateral (USD)</label><input id="coll" type="number" step="any" min="0" required></div>
+      <div><label for="mmr">Maintenance margin (%)</label><input id="mmr" type="number" step="any" min="0" max="50" value="2.5" required></div>
+      <div><label for="alert">Alert when within (%)</label><input id="alert" type="number" step="any" min="0" value="10"></div>
+      <div><label>&nbsp;</label><button type="submit">Add position</button></div>
+    </form>
+    <p class="note">Collateral is the margin currently backing the position after fees and funding paid. Maintenance margin differs by venue, market and size; enter your venue's figure. Hand-entered positions use the isolated-margin formula, with no cross-margin, partial liquidation or liquidation fee.</p>
+  </section>
+
+  <section>
+    <h2>Jupiter Perps market data</h2>
+    <div class="wrap"><table id="mk"><thead><tr><th>Market</th><th>Price</th><th>24h change</th><th>24h high</th><th>24h low</th><th>Open fee</th><th>Long borrow rate</th><th>Short borrow rate</th></tr></thead><tbody></tbody></table></div>
+    <p class="note">As reported by the Jupiter Perps API (<code>market-stats</code> and <code>pool-info</code>). Borrow rates are shown as the API returns them; check Jupiter's documentation for the period they apply to.</p>
+  </section>
+
+  <section>
+    <h2>What a leverage level means</h2>
+    <div class="row">
+      <div><label for="lside">Side</label><select id="lside"><option value="long">Long</option><option value="short">Short</option></select></div>
+      <div><label for="lmmr">Maintenance margin (%)</label><input id="lmmr" type="number" step="any" value="2.5"></div>
+    </div>
+    <div class="wrap"><table id="lad"><thead><tr><th>Leverage</th><th>Move against you that liquidates</th></tr></thead><tbody></tbody></table></div>
+  </section>
+
+  <footer>Not financial advice. Data: Jupiter Perps API, Jupiter Price API, CoinGecko. Built with AI-assisted coding. <a href="https://github.com/PrafullJ0shi/herd-jupiter">Source and tests</a>. Component of <a href="../">Herd Jupiter</a>, from <a href="https://github.com/PrafullJ0shi/liqwatch">liqwatch</a>.</footer>
+</main>
+<script src="./lib.js"></script>
+<script src="./app.js"></script>
+</body>
+</html>
