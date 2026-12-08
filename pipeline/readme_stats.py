@@ -12,7 +12,7 @@ L = [f"Built {ts(d['built_at'])} from the files in `docs/data/`. Chain read {ts(
      f"| Wallets active in 30 days / 7 days / 24 hours | {u['active_30d']:,} / {u['active_7d']:,} / {u['active_24h']:,} |"]
 a = f["all_read"]
 L.append(f"| Screen (wallets read: {a['read']:,}) | stage A failed {a['fail_A_size']:,}, stage B failed {a['fail_B_profit']:,}, stage C failed {a['fail_C']:,}; **{a['strict']:,} strict + {a['probable']:,} probable** real traders |")
-L.append(f"| Screened traders holding a position now | {hs['with_open_positions']:,} ({hs['persistent']:,} persistent) |")
+L.append(f"| Screened traders holding a position now | {hs['with_open_positions']:,} of {hs['strict'] + hs['probable']:,} ({hs['persistent']:,} of the {hs['strict'] + hs['probable']:,} were in profit in both halves of the 30 days) |")
 for k in ["SOL", "BTC", "ETH"]:
     b = d["herd_open"][k]; o = u["markets"][k]; x = m[k]
     hl = f"{b['wallets_long']} long / {b['wallets_short']} short wallets, {b['long_share_usd'] * 100:.0f}% of notional long" if b["long_share_usd"] is not None else "no screened holders"

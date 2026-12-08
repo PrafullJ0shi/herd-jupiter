@@ -52,6 +52,15 @@ def book_row(name, b):
 BOOK_HEAD = ["Group", "Wallets", "Long / short wallets", "Long notional", "Short notional", "Long share of notional", "Crowding"]
 
 
+def divergence(d):
+    parts = []
+    for k in MKTS:
+        h, a = d["herd_open"][k], d["universe"]["markets"][k]
+        if h["long_share_usd"] is None or a["long_share_usd"] is None: continue
+        parts.append(f'{k}: screened traders {pct(h["long_share_usd"])} long by notional ({n(h["wallets"])} wallets), every open wallet {pct(a["long_share_usd"])} long ({n(a["wallets"])} wallets)')
+    return f'<p class="col"><b>Screened traders against the crowd.</b> {E("; ".join(parts))}.</p>' if parts else ""
+
+
 def fresh_blood(d):
     fb = d.get("fresh_blood")
     if not fb: return '<p class="note">New-versus-returning split not computed for this snapshot.</p>'
@@ -87,7 +96,7 @@ def main():
         rows.append(book_row(f"{k}: every open wallet", {**u["markets"][k]}))
     S.append(f'''<section id="herd"><h2>The herd behind the call</h2>
 <p class="col">The screen below found <b>{n(hs["strict"])}</b> strict and <b>{n(hs["probable"])}</b> probable real traders among the wallets whose 30-day trades were read; {n(hs["with_open_positions"])} of them hold a position now and {n(hs["persistent"])} were in profit in both halves of the 30 days (persistent). Crowding is 100 times the gap between long and short notional over their sum: 0 is an even split, 100 is one-sided.</p>
-{table(BOOK_HEAD, rows)}</section>''')
+{divergence(d)}{table(BOOK_HEAD, rows)}</section>''')
     # universe
     rows = [[k, n(u["markets"][k]["wallets_ever"]), n(u["markets"][k]["open_wallets"]), f'{n(u["markets"][k]["long_accounts"])} / {n(u["markets"][k]["short_accounts"])}',
              usd(u["markets"][k]["long_usd"]), usd(u["markets"][k]["short_usd"])] for k in MKTS]

@@ -133,7 +133,7 @@ def main():
             m = MINT.get(p.get("marketMint"))
             if not m: continue
             lp.append({"owner": w, "market": m, "side": p["side"], "size": S.f(p["size"]), "collateral": S.f(p["collateral"]),
-                       "liq": S.f(p["liquidationPrice"]), "pnlAfterFees": S.f(p.get("pnlAfterFees")), "entry": S.f(p["entryPrice"]), "leverage": S.f(p.get("leverage"))})
+                       "liq": S.f(p["liquidationPrice"]), "pnlAfterFees": S.f(p.get("pnlAfterFees")) / 1e6, "entry": S.f(p["entryPrice"]), "leverage": S.f(p.get("leverage"))})
     for p in lp:
         pr = prices[p["market"]]
         p["distance"] = ((pr - p["liq"]) / pr if p["side"] == "long" else (p["liq"] - pr) / pr) if p["liq"] > 0 else None
