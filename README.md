@@ -136,7 +136,7 @@ Then open http://localhost:8000. To rebuild the data (about an hour on the free 
 mkdir -p work && cd work
 python3 ../pipeline/fetch_accounts.py && python3 ../pipeline/decode_accounts.py
 python3 ../pipeline/fetch_positions.py && python3 ../pipeline/fetch_trades.py
-python3 ../pipeline/fresh_new.py                                   # new vs returning wallets (needs fresh-cand.json, see METHOD)
+python3 ../pipeline/fresh_new.py                                   # new vs returning wallets
 python3 ../pipeline/drift_accounts.py && python3 ../pipeline/drift_decode.py --overlap   # optional: Drift
 cd .. && python3 pipeline/analyse.py work && python3 pipeline/build_site.py && python3 pipeline/make_images.py
 ```

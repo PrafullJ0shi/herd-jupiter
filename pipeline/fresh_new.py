@@ -3,6 +3,15 @@
 when each account was created (oldest signature, public RPC). New wallet = every account created
 in that 24 h. Writes fresh-new.json."""
 import json, urllib.request, time
+import os, collections
+if not os.path.exists("fresh-cand.json"):
+    # wallets whose every position account was touched in the 24 h before the chain read
+    g = int(os.path.getmtime("positions.jsonl")); acc = collections.defaultdict(list)
+    for l in open("positions.jsonl"):
+        p = json.loads(l); acc[p["owner"]].append((p["pk"], p["update_time"]))
+    act = [w for w, a in acc.items() if max(t for _, t in a) >= g - 86400]
+    cand = {w: [pk for pk, _ in acc[w]] for w in act if min(t for _, t in acc[w]) >= g - 86400}
+    json.dump({"gpa_time": g, "active24": len(act), "candidates": cand}, open("fresh-cand.json", "w"))
 C = json.load(open("fresh-cand.json")); g = C["gpa_time"]
 def rpc(m, p):
     for i in range(8):
