@@ -1,0 +1,1766 @@
+{
+ "built_at": 1796733318,
+ "fresh_blood": null,
+ "label": "paper / untested, not advice",
+ "universe": {
+  "read_at": 1796732130,
+  "position_accounts": 897348,
+  "wallets_ever": 433143,
+  "open_accounts": 4800,
+  "open_wallets": 4009,
+  "open_usd": 57169564,
+  "open_collateral_usd": 18984049,
+  "active_24h": 2303,
+  "active_7d": 11235,
+  "active_30d": 18600,
+  "markets": {
+   "SOL": {
+    "wallets_ever": 395933,
+    "open_wallets": 2747,
+    "long_accounts": 2280,
+    "short_accounts": 552,
+    "wallets": 2747,
+    "wallets_long": 2254,
+    "wallets_short": 493,
+    "long_usd": 28684448,
+    "short_usd": 4859880,
+    "count_lean": 0.6411,
+    "usd_lean": 0.7102,
+    "long_share_wallets": 0.8205,
+    "long_share_usd": 0.8551
+   },
+   "BTC": {
+    "wallets_ever": 122785,
+    "open_wallets": 1445,
+    "long_accounts": 1105,
+    "short_accounts": 396,
+    "wallets": 1445,
+    "wallets_long": 1079,
+    "wallets_short": 366,
+    "long_usd": 12464352,
+    "short_usd": 6580277,
+    "count_lean": 0.4934,
+    "usd_lean": 0.309,
+    "long_share_wallets": 0.7467,
+    "long_share_usd": 0.6545
+   },
+   "ETH": {
+    "wallets_ever": 91289,
+    "open_wallets": 461,
+    "long_accounts": 360,
+    "short_accounts": 107,
+    "wallets": 461,
+    "wallets_long": 356,
+    "wallets_short": 105,
+    "long_usd": 3194728,
+    "short_usd": 1385879,
+    "count_lean": 0.5445,
+    "usd_lean": 0.3949,
+    "long_share_wallets": 0.7722,
+    "long_share_usd": 0.6974
+   }
+  }
+ },
+ "ghost": {
+  "closed_accounts": 892548,
+  "open_accounts": 4800,
+  "closed_by_last_touch": [
+   [
+    "last 24 hours",
+    2077
+   ],
+   [
+    "1 to 7 days",
+    12338
+   ],
+   [
+    "7 to 30 days",
+    14516
+   ],
+   [
+    "30 to 180 days",
+    52248
+   ],
+   [
+    "180 days to 1 year",
+    85770
+   ],
+   [
+    "over a year",
+    725599
+   ]
+  ],
+  "wallets_nothing_open_by_last_touch": [
+   [
+    "last 24 hours",
+    1137
+   ],
+   [
+    "1 to 7 days",
+    7045
+   ],
+   [
+    "7 to 30 days",
+    7090
+   ],
+   [
+    "30 to 180 days",
+    23487
+   ],
+   [
+    "180 days to 1 year",
+    42209
+   ],
+   [
+    "over a year",
+    348166
+   ]
+  ]
+ },
+ "concentration": {
+  "wallets": 4009,
+  "top1pct_share": 0.4939,
+  "top10pct_share": 0.8494,
+  "top10_wallets_share": 0.3014,
+  "wallets_for_half": 42,
+  "effective_wallets": 76.7,
+  "largest_wallet_share": 0.0623
+ },
+ "tiers": [
+  {
+   "tier": "under $2k",
+   "wallets": 3330,
+   "markets": {
+    "SOL": {
+     "wallets": 2217,
+     "wallets_long": 1772,
+     "wallets_short": 445,
+     "long_usd": 3575458,
+     "short_usd": 1026721,
+     "count_lean": 0.5986,
+     "usd_lean": 0.5538,
+     "long_share_wallets": 0.7993,
+     "long_share_usd": 0.7769
+    },
+    "BTC": {
+     "wallets": 1225,
+     "wallets_long": 889,
+     "wallets_short": 336,
+     "long_usd": 1641807,
+     "short_usd": 969149,
+     "count_lean": 0.4514,
+     "usd_lean": 0.2576,
+     "long_share_wallets": 0.7257,
+     "long_share_usd": 0.6288
+    },
+    "ETH": {
+     "wallets": 386,
+     "wallets_long": 288,
+     "wallets_short": 98,
+     "long_usd": 418131,
+     "short_usd": 177583,
+     "count_lean": 0.4922,
+     "usd_lean": 0.4038,
+     "long_share_wallets": 0.7461,
+     "long_share_usd": 0.7019
+    }
+   }
+  },
+  {
+   "tier": "$2k to $10k",
+   "wallets": 425,
+   "markets": {
+    "SOL": {
+     "wallets": 324,
+     "wallets_long": 289,
+     "wallets_short": 35,
+     "long_usd": 4150980,
+     "short_usd": 1064397,
+     "count_lean": 0.784,
+     "usd_lean": 0.5918,
+     "long_share_wallets": 0.892,
+     "long_share_usd": 0.7959
+    },
+    "BTC": {
+     "wallets": 146,
+     "wallets_long": 125,
+     "wallets_short": 21,
+     "long_usd": 1668758,
+     "short_usd": 808202,
+     "count_lean": 0.7123,
+     "usd_lean": 0.3474,
+     "long_share_wallets": 0.8562,
+     "long_share_usd": 0.6737
+    },
+    "ETH": {
+     "wallets": 50,
+     "wallets_long": 46,
+     "wallets_short": 4,
+     "long_usd": 449619,
+     "short_usd": 57072,
+     "count_lean": 0.84,
+     "usd_lean": 0.7747,
+     "long_share_wallets": 0.92,
+     "long_share_usd": 0.8874
+    }
+   }
+  },
+  {
+   "tier": "$10k to $50k",
+   "wallets": 192,
+   "markets": {
+    "SOL": {
+     "wallets": 157,
+     "wallets_long": 148,
+     "wallets_short": 9,
+     "long_usd": 7792364,
+     "short_usd": 601713,
+     "count_lean": 0.8854,
+     "usd_lean": 0.8566,
+     "long_share_wallets": 0.9427,
+     "long_share_usd": 0.9283
+    },
+    "BTC": {
+     "wallets": 59,
+     "wallets_long": 52,
+     "wallets_short": 7,
+     "long_usd": 2940582,
+     "short_usd": 1142852,
+     "count_lean": 0.7627,
+     "usd_lean": 0.4402,
+     "long_share_wallets": 0.8814,
+     "long_share_usd": 0.7201
+    },
+    "ETH": {
+     "wallets": 17,
+     "wallets_long": 16,
+     "wallets_short": 1,
+     "long_usd": 660551,
+     "short_usd": 17728,
+     "count_lean": 0.8824,
+     "usd_lean": 0.9477,
+     "long_share_wallets": 0.9412,
+     "long_share_usd": 0.9739
+    }
+   }
+  },
+  {
+   "tier": "$50k and up",
+   "wallets": 62,
+   "markets": {
+    "SOL": {
+     "wallets": 49,
+     "wallets_long": 45,
+     "wallets_short": 4,
+     "long_usd": 13165647,
+     "short_usd": 2167049,
+     "count_lean": 0.8367,
+     "usd_lean": 0.7173,
+     "long_share_wallets": 0.9184,
+     "long_share_usd": 0.8587
+    },
+    "BTC": {
+     "wallets": 15,
+     "wallets_long": 13,
+     "wallets_short": 2,
+     "long_usd": 6213206,
+     "short_usd": 3660074,
+     "count_lean": 0.7333,
+     "usd_lean": 0.2586,
+     "long_share_wallets": 0.8667,
+     "long_share_usd": 0.6293
+    },
+    "ETH": {
+     "wallets": 8,
+     "wallets_long": 6,
+     "wallets_short": 2,
+     "long_usd": 1666427,
+     "short_usd": 1133495,
+     "count_lean": 0.5,
+     "usd_lean": 0.1903,
+     "long_share_wallets": 0.75,
+     "long_share_usd": 0.5952
+    }
+   }
+  }
+ ],
+ "multi_market": {
+  "wallets": 497,
+  "three_markets": 147,
+  "open_usd": 11102327,
+  "share_of_open_usd": 0.1942,
+  "markets": {
+   "SOL": {
+    "wallets": 436,
+    "wallets_long": 375,
+    "wallets_short": 61,
+    "long_usd": 3149933,
+    "short_usd": 331858,
+    "count_lean": 0.7202,
+    "usd_lean": 0.8094,
+    "long_share_wallets": 0.8601,
+    "long_share_usd": 0.9047
+   },
+   "BTC": {
+    "wallets": 433,
+    "wallets_long": 361,
+    "wallets_short": 72,
+    "long_usd": 4269175,
+    "short_usd": 1275508,
+    "count_lean": 0.6674,
+    "usd_lean": 0.5399,
+    "long_share_wallets": 0.8337,
+    "long_share_usd": 0.77
+   },
+   "ETH": {
+    "wallets": 272,
+    "wallets_long": 223,
+    "wallets_short": 49,
+    "long_usd": 1194795,
+    "short_usd": 881058,
+    "count_lean": 0.6397,
+    "usd_lean": 0.1511,
+    "long_share_wallets": 0.8199,
+    "long_share_usd": 0.5756
+   }
+  }
+ },
+ "fresh_60min": {
+  "SOL": {
+   "wallets": 54,
+   "wallets_long": 23,
+   "wallets_short": 31,
+   "long_usd": 337027,
+   "short_usd": 260442,
+   "count_lean": -0.1481,
+   "usd_lean": 0.1282,
+   "long_share_wallets": 0.4259,
+   "long_share_usd": 0.5641
+  },
+  "BTC": {
+   "wallets": 29,
+   "wallets_long": 11,
+   "wallets_short": 18,
+   "long_usd": 199688,
+   "short_usd": 479862,
+   "count_lean": -0.2414,
+   "usd_lean": -0.4123,
+   "long_share_wallets": 0.3793,
+   "long_share_usd": 0.2939
+  },
+  "ETH": {
+   "wallets": 6,
+   "wallets_long": 4,
+   "wallets_short": 2,
+   "long_usd": 66890,
+   "short_usd": 3006,
+   "count_lean": 0.3333,
+   "usd_lean": 0.914,
+   "long_share_wallets": 0.6667,
+   "long_share_usd": 0.957
+  }
+ },
+ "fresh_24h": {
+  "SOL": {
+   "wallets": 534,
+   "wallets_long": 381,
+   "wallets_short": 153,
+   "long_usd": 3850223,
+   "short_usd": 1855768,
+   "count_lean": 0.427,
+   "usd_lean": 0.3495,
+   "long_share_wallets": 0.7135,
+   "long_share_usd": 0.6748
+  },
+  "BTC": {
+   "wallets": 276,
+   "wallets_long": 154,
+   "wallets_short": 122,
+   "long_usd": 1029453,
+   "short_usd": 5337196,
+   "count_lean": 0.1159,
+   "usd_lean": -0.6766,
+   "long_share_wallets": 0.558,
+   "long_share_usd": 0.1617
+  },
+  "ETH": {
+   "wallets": 70,
+   "wallets_long": 51,
+   "wallets_short": 19,
+   "long_usd": 243126,
+   "short_usd": 855884,
+   "count_lean": 0.4571,
+   "usd_lean": -0.5576,
+   "long_share_wallets": 0.7286,
+   "long_share_usd": 0.2212
+  }
+ },
+ "herd_open": {
+  "SOL": {
+   "wallets": 29,
+   "wallets_long": 14,
+   "wallets_short": 15,
+   "long_usd": 1012434,
+   "short_usd": 2355681,
+   "count_lean": -0.0345,
+   "usd_lean": -0.3988,
+   "long_share_wallets": 0.4828,
+   "long_share_usd": 0.3006
+  },
+  "BTC": {
+   "wallets": 15,
+   "wallets_long": 5,
+   "wallets_short": 10,
+   "long_usd": 164835,
+   "short_usd": 182005,
+   "count_lean": -0.3333,
+   "usd_lean": -0.0495,
+   "long_share_wallets": 0.3333,
+   "long_share_usd": 0.4752
+  },
+  "ETH": {
+   "wallets": 5,
+   "wallets_long": 3,
+   "wallets_short": 2,
+   "long_usd": 109192,
+   "short_usd": 11612,
+   "count_lean": 0.2,
+   "usd_lean": 0.8077,
+   "long_share_wallets": 0.6,
+   "long_share_usd": 0.9039
+  }
+ },
+ "persistent_open": {
+  "SOL": {
+   "wallets": 19,
+   "wallets_long": 7,
+   "wallets_short": 12,
+   "long_usd": 568629,
+   "short_usd": 2301648,
+   "count_lean": -0.2632,
+   "usd_lean": -0.6038,
+   "long_share_wallets": 0.3684,
+   "long_share_usd": 0.1981
+  },
+  "BTC": {
+   "wallets": 11,
+   "wallets_long": 2,
+   "wallets_short": 9,
+   "long_usd": 43981,
+   "short_usd": 180235,
+   "count_lean": -0.6364,
+   "usd_lean": -0.6077,
+   "long_share_wallets": 0.1818,
+   "long_share_usd": 0.1962
+  },
+  "ETH": {
+   "wallets": 3,
+   "wallets_long": 1,
+   "wallets_short": 2,
+   "long_usd": 44845,
+   "short_usd": 11612,
+   "count_lean": -0.3333,
+   "usd_lean": 0.5886,
+   "long_share_wallets": 0.3333,
+   "long_share_usd": 0.7943
+  }
+ },
+ "cascade_all_open": {
+  "SOL": {
+   "long": {
+    "usd": 28602544,
+    "bands": [
+     [
+      "past or under 2%",
+      388651,
+      24
+     ],
+     [
+      "2 to 5%",
+      2352579,
+      158
+     ],
+     [
+      "5 to 10%",
+      2121258,
+      209
+     ],
+     [
+      "10 to 20%",
+      5415854,
+      552
+     ],
+     [
+      "20% or more",
+      18324202,
+      1331
+     ]
+    ],
+    "within5_usd": 2741230,
+    "within10_usd": 4862487
+   },
+   "short": {
+    "usd": 4587520,
+    "bands": [
+     [
+      "past or under 2%",
+      289208,
+      37
+     ],
+     [
+      "2 to 5%",
+      512183,
+      49
+     ],
+     [
+      "5 to 10%",
+      2065394,
+      74
+     ],
+     [
+      "10 to 20%",
+      369496,
+      50
+     ],
+     [
+      "20% or more",
+      1351238,
+      319
+     ]
+    ],
+    "within5_usd": 801391,
+    "within10_usd": 2866786
+   },
+   "closer": "long",
+   "move_5pct_down_liquidates_usd": 2741230,
+   "move_5pct_up_liquidates_usd": 801391
+  },
+  "BTC": {
+   "long": {
+    "usd": 12405041,
+    "bands": [
+     [
+      "past or under 2%",
+      171010,
+      11
+     ],
+     [
+      "2 to 5%",
+      1073881,
+      66
+     ],
+     [
+      "5 to 10%",
+      351653,
+      81
+     ],
+     [
+      "10 to 20%",
+      1414205,
+      327
+     ],
+     [
+      "20% or more",
+      9394292,
+      617
+     ]
+    ],
+    "within5_usd": 1244891,
+    "within10_usd": 1596543
+   },
+   "short": {
+    "usd": 6428079,
+    "bands": [
+     [
+      "past or under 2%",
+      2093209,
+      28
+     ],
+     [
+      "2 to 5%",
+      3015609,
+      67
+     ],
+     [
+      "5 to 10%",
+      291404,
+      54
+     ],
+     [
+      "10 to 20%",
+      178351,
+      49
+     ],
+     [
+      "20% or more",
+      849506,
+      186
+     ]
+    ],
+    "within5_usd": 5108819,
+    "within10_usd": 5400222
+   },
+   "closer": "short",
+   "move_5pct_down_liquidates_usd": 1244891,
+   "move_5pct_up_liquidates_usd": 5108819
+  },
+  "ETH": {
+   "long": {
+    "usd": 3203958,
+    "bands": [
+     [
+      "past or under 2%",
+      16038,
+      2
+     ],
+     [
+      "2 to 5%",
+      144839,
+      21
+     ],
+     [
+      "5 to 10%",
+      1764920,
+      29
+     ],
+     [
+      "10 to 20%",
+      528479,
+      108
+     ],
+     [
+      "20% or more",
+      749681,
+      200
+     ]
+    ],
+    "within5_usd": 160878,
+    "within10_usd": 1925798
+   },
+   "short": {
+    "usd": 1386414,
+    "bands": [
+     [
+      "past or under 2%",
+      24583,
+      4
+     ],
+     [
+      "2 to 5%",
+      94074,
+      8
+     ],
+     [
+      "5 to 10%",
+      796015,
+      16
+     ],
+     [
+      "10 to 20%",
+      2517,
+      7
+     ],
+     [
+      "20% or more",
+      469225,
+      73
+     ]
+    ],
+    "within5_usd": 118657,
+    "within10_usd": 914672
+   },
+   "closer": "long",
+   "move_5pct_down_liquidates_usd": 160878,
+   "move_5pct_up_liquidates_usd": 118657
+  }
+ },
+ "cascade_herd": {
+  "SOL": {
+   "long": {
+    "usd": 1012434,
+    "bands": [
+     [
+      "past or under 2%",
+      0,
+      0
+     ],
+     [
+      "2 to 5%",
+      322214,
+      4
+     ],
+     [
+      "5 to 10%",
+      469977,
+      2
+     ],
+     [
+      "10 to 20%",
+      184467,
+      5
+     ],
+     [
+      "20% or more",
+      35776,
+      3
+     ]
+    ],
+    "within5_usd": 322214,
+    "within10_usd": 792191
+   },
+   "short": {
+    "usd": 2355681,
+    "bands": [
+     [
+      "past or under 2%",
+      0,
+      0
+     ],
+     [
+      "2 to 5%",
+      0,
+      0
+     ],
+     [
+      "5 to 10%",
+      1669428,
+      3
+     ],
+     [
+      "10 to 20%",
+      226233,
+      3
+     ],
+     [
+      "20% or more",
+      460019,
+      9
+     ]
+    ],
+    "within5_usd": 0,
+    "within10_usd": 1669428
+   },
+   "closer": "long",
+   "move_5pct_down_liquidates_usd": 322214,
+   "move_5pct_up_liquidates_usd": 0
+  },
+  "BTC": {
+   "long": {
+    "usd": 164835,
+    "bands": [
+     [
+      "past or under 2%",
+      0,
+      0
+     ],
+     [
+      "2 to 5%",
+      0,
+      0
+     ],
+     [
+      "5 to 10%",
+      127233,
+      2
+     ],
+     [
+      "10 to 20%",
+      11030,
+      1
+     ],
+     [
+      "20% or more",
+      26572,
+      3
+     ]
+    ],
+    "within5_usd": 0,
+    "within10_usd": 127233
+   },
+   "short": {
+    "usd": 182005,
+    "bands": [
+     [
+      "past or under 2%",
+      0,
+      0
+     ],
+     [
+      "2 to 5%",
+      0,
+      0
+     ],
+     [
+      "5 to 10%",
+      59152,
+      1
+     ],
+     [
+      "10 to 20%",
+      54811,
+      3
+     ],
+     [
+      "20% or more",
+      68043,
+      6
+     ]
+    ],
+    "within5_usd": 0,
+    "within10_usd": 59152
+   },
+   "closer": "neither",
+   "move_5pct_down_liquidates_usd": 0,
+   "move_5pct_up_liquidates_usd": 0
+  },
+  "ETH": {
+   "long": {
+    "usd": 109192,
+    "bands": [
+     [
+      "past or under 2%",
+      0,
+      0
+     ],
+     [
+      "2 to 5%",
+      0,
+      0
+     ],
+     [
+      "5 to 10%",
+      0,
+      0
+     ],
+     [
+      "10 to 20%",
+      64347,
+      2
+     ],
+     [
+      "20% or more",
+      44845,
+      1
+     ]
+    ],
+    "within5_usd": 0,
+    "within10_usd": 0
+   },
+   "short": {
+    "usd": 11612,
+    "bands": [
+     [
+      "past or under 2%",
+      0,
+      0
+     ],
+     [
+      "2 to 5%",
+      0,
+      0
+     ],
+     [
+      "5 to 10%",
+      0,
+      0
+     ],
+     [
+      "10 to 20%",
+      0,
+      0
+     ],
+     [
+      "20% or more",
+      11612,
+      2
+     ]
+    ],
+    "within5_usd": 0,
+    "within10_usd": 0
+   },
+   "closer": "neither",
+   "move_5pct_down_liquidates_usd": 0,
+   "move_5pct_up_liquidates_usd": 0
+  }
+ },
+ "pool": {
+  "SOL": {
+   "guaranteed_usd": 16075358,
+   "global_short_usd": 4826763,
+   "utilization_pct": "7.52"
+  },
+  "ETH": {
+   "guaranteed_usd": 2706098,
+   "global_short_usd": 1384238,
+   "utilization_pct": "6.67"
+  },
+  "BTC": {
+   "guaranteed_usd": 7919277,
+   "global_short_usd": 6421533,
+   "utilization_pct": "15.97"
+  }
+ },
+ "pool_info": {
+  "SOL": {
+   "longUtilizationPercent": "7.52",
+   "shortUtilizationPercent": "50.33",
+   "longBorrowRatePercent": "0.0014",
+   "shortBorrowRatePercent": "0.0005",
+   "openFeePercent": "0.06"
+  },
+  "BTC": {
+   "longUtilizationPercent": "15.97",
+   "shortUtilizationPercent": "50.33",
+   "longBorrowRatePercent": "0.0014",
+   "shortBorrowRatePercent": "0.0005",
+   "openFeePercent": "0.06"
+  },
+  "ETH": {
+   "longUtilizationPercent": "6.67",
+   "shortUtilizationPercent": "50.33",
+   "longBorrowRatePercent": "0.0013",
+   "shortBorrowRatePercent": "0.0005",
+   "openFeePercent": "0.06"
+  }
+ },
+ "prices": {
+  "SOL": 60.305861,
+  "BTC": 47753.21881175,
+  "ETH": 1455.17459871
+ },
+ "price_change_24h": {
+  "SOL": "-2.604161654434611",
+  "BTC": "1.4718643951400288",
+  "ETH": "-0.6889327300893987"
+ },
+ "live_positions": {
+  "read_at": 1796732488,
+  "wallets": 4007,
+  "failed": 0,
+  "positions": 4757
+ },
+ "funnel": {
+  "window_start": 1794140328,
+  "window_end": 1796732328,
+  "ingested": 433143,
+  "open_now": 4009,
+  "active_30d": 18600,
+  "queued": 19279,
+  "trade_read_errors": 0,
+  "open_wallets": {
+   "read": 4007,
+   "fail_A_size": 3432,
+   "fail_B_profit": 438,
+   "reached_C": 137,
+   "fail_C": 101,
+   "fail_C_reasons": [
+    [
+     "few_round_trips",
+     78
+    ],
+    [
+     "one_big_hour",
+     7
+    ],
+    [
+     "hedger",
+     4
+    ],
+    [
+     "few_active_days",
+     4
+    ],
+    [
+     "wash",
+     3
+    ],
+    [
+     "mm_short_holds",
+     2
+    ],
+    [
+     "mm_fill_rate",
+     2
+    ],
+    [
+     "no_quiet_stretch",
+     1
+    ]
+   ],
+   "strict": 21,
+   "probable": 15
+  },
+  "all_read": {
+   "read": 8195,
+   "fail_A_size": 7028,
+   "fail_B_profit": 753,
+   "reached_C": 414,
+   "fail_C": 349,
+   "fail_C_reasons": [
+    [
+     "few_round_trips",
+     230
+    ],
+    [
+     "mm_short_holds",
+     37
+    ],
+    [
+     "wash",
+     34
+    ],
+    [
+     "few_active_days",
+     32
+    ],
+    [
+     "one_big_hour",
+     9
+    ],
+    [
+     "hedger",
+     4
+    ],
+    [
+     "mm_fill_rate",
+     2
+    ],
+    [
+     "no_quiet_stretch",
+     1
+    ]
+   ],
+   "strict": 38,
+   "probable": 27
+  }
+ },
+ "herd_size": {
+  "strict": 38,
+  "probable": 27,
+  "persistent": 38,
+  "with_open_positions": 36
+ },
+ "liquidations_24h": {
+  "SOL": {
+   "long": [
+    168,
+    3679105.9499999997
+   ],
+   "short": [
+    61,
+    2325663.3299999996
+   ]
+  },
+  "BTC": {
+   "long": [
+    58,
+    918423.0600000002
+   ],
+   "short": [
+    57,
+    1509469.6699999997
+   ]
+  },
+  "ETH": {
+   "long": [
+    20,
+    109512.54999999999
+   ],
+   "short": [
+    9,
+    29989.909999999996
+   ]
+  }
+ },
+ "capitulation_waves": {
+  "count": 41,
+  "latest": [
+   {
+    "market": "SOL",
+    "start": 1796661429,
+    "wallets": 4
+   },
+   {
+    "market": "SOL",
+    "start": 1796611777,
+    "wallets": 3
+   },
+   {
+    "market": "BTC",
+    "start": 1796560253,
+    "wallets": 3
+   },
+   {
+    "market": "SOL",
+    "start": 1796524986,
+    "wallets": 4
+   },
+   {
+    "market": "SOL",
+    "start": 1796521217,
+    "wallets": 3
+   },
+   {
+    "market": "SOL",
+    "start": 1796516779,
+    "wallets": 3
+   },
+   {
+    "market": "SOL",
+    "start": 1796506904,
+    "wallets": 3
+   },
+   {
+    "market": "SOL",
+    "start": 1796491945,
+    "wallets": 4
+   }
+  ]
+ },
+ "meter": {
+  "SOL": {
+   "label": "WAIT",
+   "score": 8.8,
+   "raw": 8.8,
+   "inputs_with_data": 14,
+   "inputs_total": 14,
+   "high_vol": false,
+   "sigma_1h_24h": 0.00616,
+   "sigma_1h_7d": 0.01258,
+   "atr_1h": 0.7032,
+   "price": 60.305861,
+   "strongest": {
+    "name": "Wallets open in 2+ markets",
+    "value": 0.809,
+    "detail": "375 long / 61 short, $3,149,933 vs $331,858"
+   },
+   "inputs": [
+    {
+     "name": "Herd wallets by count",
+     "value": -0.035,
+     "detail": "14 long / 15 short of 29 screened traders holding SOL"
+    },
+    {
+     "name": "Herd wallets by size",
+     "value": -0.399,
+     "detail": "$1,012,434 long vs $2,355,681 short"
+    },
+    {
+     "name": "Persistent traders",
+     "value": -0.263,
+     "detail": "7 long / 12 short of 19 (up in both halves of the 30 days)"
+    },
+    {
+     "name": "Every open wallet by count",
+     "value": 0.641,
+     "detail": "2,254 long / 493 short of 2,747 open wallets"
+    },
+    {
+     "name": "Every open wallet by size",
+     "value": 0.71,
+     "detail": "$28,684,448 long vs $4,859,880 short"
+    },
+    {
+     "name": "$50k+ collateral wallets",
+     "value": 0.717,
+     "detail": "45 long / 4 short, $13,165,647 vs $2,167,049"
+    },
+    {
+     "name": "Wallets open in 2+ markets",
+     "value": 0.809,
+     "detail": "375 long / 61 short, $3,149,933 vs $331,858"
+    },
+    {
+     "name": "Fresh entries, last 60 min",
+     "value": 0.128,
+     "detail": "23 long / 31 short opened, $337,027 vs $260,442"
+    },
+    {
+     "name": "Herd fresh entries, last 24 h",
+     "value": -0.211,
+     "detail": "4 long / 4 short, $581,689 vs $892,307"
+    },
+    {
+     "name": "Liquidations, last 24 h",
+     "value": -0.225,
+     "detail": "168 longs ($3,679,106) and 61 shorts ($2,325,663) liquidated; more shorts liquidated points up"
+    },
+    {
+     "name": "Notional within 5% of liquidation",
+     "value": -0.548,
+     "detail": "$2,741,230 of longs and $801,391 of shorts; more shorts close to liquidation points up"
+    },
+    {
+     "name": "Trend, 1 h",
+     "value": -0.053,
+     "detail": "-0.13% (Binance 1h close)"
+    },
+    {
+     "name": "Trend, 4 h",
+     "value": 0.132,
+     "detail": "+0.67%"
+    },
+    {
+     "name": "Trend, 24 h",
+     "value": -0.169,
+     "detail": "-2.08%"
+    }
+   ],
+   "plan": null,
+   "crowding": {
+    "score": 40,
+    "all_open_score": 71
+   }
+  },
+  "BTC": {
+   "label": "WAIT",
+   "score": 8.6,
+   "raw": 8.6,
+   "inputs_with_data": 14,
+   "inputs_total": 14,
+   "high_vol": false,
+   "sigma_1h_24h": 0.00616,
+   "sigma_1h_7d": 0.01254,
+   "atr_1h": 562.5065,
+   "price": 47753.21881175,
+   "strongest": {
+    "name": "Persistent traders",
+    "value": -0.636,
+    "detail": "2 long / 9 short of 11 (up in both halves of the 30 days)"
+   },
+   "inputs": [
+    {
+     "name": "Herd wallets by count",
+     "value": -0.333,
+     "detail": "5 long / 10 short of 15 screened traders holding BTC"
+    },
+    {
+     "name": "Herd wallets by size",
+     "value": -0.05,
+     "detail": "$164,835 long vs $182,005 short"
+    },
+    {
+     "name": "Persistent traders",
+     "value": -0.636,
+     "detail": "2 long / 9 short of 11 (up in both halves of the 30 days)"
+    },
+    {
+     "name": "Every open wallet by count",
+     "value": 0.493,
+     "detail": "1,079 long / 366 short of 1,445 open wallets"
+    },
+    {
+     "name": "Every open wallet by size",
+     "value": 0.309,
+     "detail": "$12,464,352 long vs $6,580,277 short"
+    },
+    {
+     "name": "$50k+ collateral wallets",
+     "value": 0.259,
+     "detail": "13 long / 2 short, $6,213,206 vs $3,660,074"
+    },
+    {
+     "name": "Wallets open in 2+ markets",
+     "value": 0.54,
+     "detail": "361 long / 72 short, $4,269,175 vs $1,275,508"
+    },
+    {
+     "name": "Fresh entries, last 60 min",
+     "value": -0.412,
+     "detail": "11 long / 18 short opened, $199,688 vs $479,862"
+    },
+    {
+     "name": "Herd fresh entries, last 24 h",
+     "value": 0.135,
+     "detail": "2 long / 2 short, $42,773 vs $32,622"
+    },
+    {
+     "name": "Liquidations, last 24 h",
+     "value": 0.243,
+     "detail": "58 longs ($918,423) and 57 shorts ($1,509,470) liquidated; more shorts liquidated points up"
+    },
+    {
+     "name": "Notional within 5% of liquidation",
+     "value": 0.608,
+     "detail": "$1,244,891 of longs and $5,108,819 of shorts; more shorts close to liquidation points up"
+    },
+    {
+     "name": "Trend, 1 h",
+     "value": -0.088,
+     "detail": "-0.22% (Binance 1h close)"
+    },
+    {
+     "name": "Trend, 4 h",
+     "value": -0.014,
+     "detail": "-0.07%"
+    },
+    {
+     "name": "Trend, 24 h",
+     "value": 0.152,
+     "detail": "+1.87%"
+    }
+   ],
+   "plan": null,
+   "crowding": {
+    "score": 5,
+    "all_open_score": 31
+   }
+  },
+  "ETH": {
+   "label": "WAIT",
+   "score": 14.9,
+   "raw": 14.9,
+   "inputs_with_data": 10,
+   "inputs_total": 14,
+   "high_vol": false,
+   "sigma_1h_24h": 0.00611,
+   "sigma_1h_7d": 0.01237,
+   "atr_1h": 16.3051,
+   "price": 1455.17459871,
+   "strongest": {
+    "name": "Fresh entries, last 60 min",
+    "value": 0.914,
+    "detail": "4 long / 2 short opened, $66,890 vs $3,006"
+   },
+   "inputs": [
+    {
+     "name": "Herd wallets by count",
+     "value": null,
+     "detail": "3 long / 2 short of 5 screened traders holding ETH"
+    },
+    {
+     "name": "Herd wallets by size",
+     "value": null,
+     "detail": "$109,192 long vs $11,612 short"
+    },
+    {
+     "name": "Persistent traders",
+     "value": null,
+     "detail": "1 long / 2 short of 3 (up in both halves of the 30 days)"
+    },
+    {
+     "name": "Every open wallet by count",
+     "value": 0.544,
+     "detail": "356 long / 105 short of 461 open wallets"
+    },
+    {
+     "name": "Every open wallet by size",
+     "value": 0.395,
+     "detail": "$3,194,728 long vs $1,385,879 short"
+    },
+    {
+     "name": "$50k+ collateral wallets",
+     "value": 0.19,
+     "detail": "6 long / 2 short, $1,666,427 vs $1,133,495"
+    },
+    {
+     "name": "Wallets open in 2+ markets",
+     "value": 0.151,
+     "detail": "223 long / 49 short, $1,194,795 vs $881,058"
+    },
+    {
+     "name": "Fresh entries, last 60 min",
+     "value": 0.914,
+     "detail": "4 long / 2 short opened, $66,890 vs $3,006"
+    },
+    {
+     "name": "Herd fresh entries, last 24 h",
+     "value": null,
+     "detail": "0 long / 0 short, $0 vs $0"
+    },
+    {
+     "name": "Liquidations, last 24 h",
+     "value": -0.57,
+     "detail": "20 longs ($109,513) and 9 shorts ($29,990) liquidated; more shorts liquidated points up"
+    },
+    {
+     "name": "Notional within 5% of liquidation",
+     "value": -0.151,
+     "detail": "$160,878 of longs and $118,657 of shorts; more shorts close to liquidation points up"
+    },
+    {
+     "name": "Trend, 1 h",
+     "value": -0.069,
+     "detail": "-0.17% (Binance 1h close)"
+    },
+    {
+     "name": "Trend, 4 h",
+     "value": 0.129,
+     "detail": "+0.64%"
+    },
+    {
+     "name": "Trend, 24 h",
+     "value": -0.046,
+     "detail": "-0.56%"
+    }
+   ],
+   "plan": null,
+   "crowding": {
+    "score": 81,
+    "all_open_score": 39
+   }
+  }
+ },
+ "leaderboard": [
+  {
+   "wallet": "3ciW...xfVW",
+   "status": "strict",
+   "quality": 0.6308,
+   "net_30d": 489.23,
+   "open_pnl": 0,
+   "round_trips": 10,
+   "active_days": 6,
+   "median_hold_min": 68.2,
+   "persistent": false,
+   "open": "nothing open"
+  },
+  {
+   "wallet": "3ZZF...gBTc",
+   "status": "strict",
+   "quality": 0.6133,
+   "net_30d": 4616.17,
+   "open_pnl": 0,
+   "round_trips": 8,
+   "active_days": 7,
+   "median_hold_min": 224.4,
+   "persistent": true,
+   "open": "nothing open"
+  },
+  {
+   "wallet": "2BJ9...SgYr",
+   "status": "probable",
+   "quality": 0.6076,
+   "net_30d": 10976.5,
+   "open_pnl": -5.19,
+   "round_trips": 64,
+   "active_days": 31,
+   "median_hold_min": 303.6,
+   "persistent": true,
+   "open": "short SOL $8,673"
+  },
+  {
+   "wallet": "7GnD...fgFN",
+   "status": "strict",
+   "quality": 0.6042,
+   "net_30d": 10757.46,
+   "open_pnl": -1170.38,
+   "round_trips": 21,
+   "active_days": 20,
+   "median_hold_min": 306.8,
+   "persistent": true,
+   "open": "long ETH $44,845"
+  },
+  {
+   "wallet": "3Yet...8Bcr",
+   "status": "strict",
+   "quality": 0.5979,
+   "net_30d": 4418.96,
+   "open_pnl": 0,
+   "round_trips": 12,
+   "active_days": 7,
+   "median_hold_min": 203.6,
+   "persistent": false,
+   "open": "nothing open"
+  },
+  {
+   "wallet": "Aepe...e2Fs",
+   "status": "strict",
+   "quality": 0.5919,
+   "net_30d": 15984.14,
+   "open_pnl": 985.69,
+   "round_trips": 18,
+   "active_days": 8,
+   "median_hold_min": 310.1,
+   "persistent": true,
+   "open": "long SOL $23,106"
+  },
+  {
+   "wallet": "AhHd...EKQ7",
+   "status": "strict",
+   "quality": 0.5752,
+   "net_30d": 333990.05,
+   "open_pnl": -12821.82,
+   "round_trips": 14,
+   "active_days": 17,
+   "median_hold_min": 69.2,
+   "persistent": true,
+   "open": "short SOL $788,974"
+  },
+  {
+   "wallet": "965w...psqw",
+   "status": "strict",
+   "quality": 0.5598,
+   "net_30d": 1541.12,
+   "open_pnl": 4973.88,
+   "round_trips": 11,
+   "active_days": 8,
+   "median_hold_min": 1113.6,
+   "persistent": true,
+   "open": "short BTC $26,710"
+  },
+  {
+   "wallet": "8vXZ...b9aw",
+   "status": "strict",
+   "quality": 0.543,
+   "net_30d": 42765.41,
+   "open_pnl": 12093.34,
+   "round_trips": 13,
+   "active_days": 10,
+   "median_hold_min": 29.6,
+   "persistent": true,
+   "open": "short BTC $15,239, short SOL $171,785"
+  },
+  {
+   "wallet": "jto6...YdcX",
+   "status": "probable",
+   "quality": 0.5418,
+   "net_30d": 3342.37,
+   "open_pnl": 0,
+   "round_trips": 2,
+   "active_days": 6,
+   "median_hold_min": 2853.0,
+   "persistent": true,
+   "open": "nothing open"
+  },
+  {
+   "wallet": "L39y...whEr",
+   "status": "strict",
+   "quality": 0.5325,
+   "net_30d": 13467.11,
+   "open_pnl": 0,
+   "round_trips": 6,
+   "active_days": 8,
+   "median_hold_min": 1360.6,
+   "persistent": true,
+   "open": "nothing open"
+  },
+  {
+   "wallet": "6jzA...Rpe3",
+   "status": "probable",
+   "quality": 0.5109,
+   "net_30d": 5663.71,
+   "open_pnl": -450.79,
+   "round_trips": 15,
+   "active_days": 15,
+   "median_hold_min": 539.6,
+   "persistent": true,
+   "open": "short BTC $30,227"
+  },
+  {
+   "wallet": "G7Du...bQXY",
+   "status": "strict",
+   "quality": 0.4905,
+   "net_30d": 7665.05,
+   "open_pnl": -736.63,
+   "round_trips": 60,
+   "active_days": 30,
+   "median_hold_min": 264.7,
+   "persistent": true,
+   "open": "short BTC $10,929, short ETH $9,519"
+  },
+  {
+   "wallet": "5GKV...PpkJ",
+   "status": "strict",
+   "quality": 0.4819,
+   "net_30d": 2378.47,
+   "open_pnl": 500.32,
+   "round_trips": 9,
+   "active_days": 10,
+   "median_hold_min": 4670.0,
+   "persistent": true,
+   "open": "short BTC $2,395, short ETH $2,093, short SOL $1,308"
+  },
+  {
+   "wallet": "5Gj6...ihCb",
+   "status": "strict",
+   "quality": 0.4759,
+   "net_30d": 40744.23,
+   "open_pnl": -2818.25,
+   "round_trips": 41,
+   "active_days": 15,
+   "median_hold_min": 11.0,
+   "persistent": true,
+   "open": "long SOL $98,996"
+  },
+  {
+   "wallet": "3JT6...JfDP",
+   "status": "probable",
+   "quality": 0.4755,
+   "net_30d": 9754.46,
+   "open_pnl": 0,
+   "round_trips": 32,
+   "active_days": 14,
+   "median_hold_min": 51.5,
+   "persistent": true,
+   "open": "nothing open"
+  },
+  {
+   "wallet": "2cEH...gGwj",
+   "status": "strict",
+   "quality": 0.47,
+   "net_30d": 14168.17,
+   "open_pnl": 667.67,
+   "round_trips": 11,
+   "active_days": 14,
+   "median_hold_min": 922.2,
+   "persistent": true,
+   "open": "long BTC $30,091, long SOL $48,690"
+  },
+  {
+   "wallet": "GtnT...694L",
+   "status": "probable",
+   "quality": 0.4529,
+   "net_30d": 2041.81,
+   "open_pnl": -905.79,
+   "round_trips": 4,
+   "active_days": 6,
+   "median_hold_min": 826.4,
+   "persistent": true,
+   "open": "long SOL $27,353"
+  },
+  {
+   "wallet": "3kbi...k1vj",
+   "status": "strict",
+   "quality": 0.4317,
+   "net_30d": 108.69,
+   "open_pnl": 0,
+   "round_trips": 9,
+   "active_days": 8,
+   "median_hold_min": 75.7,
+   "persistent": true,
+   "open": "nothing open"
+  },
+  {
+   "wallet": "xtLz...1sNw",
+   "status": "strict",
+   "quality": 0.4267,
+   "net_30d": 7741.93,
+   "open_pnl": -2602.43,
+   "round_trips": 13,
+   "active_days": 6,
+   "median_hold_min": 1326.5,
+   "persistent": false,
+   "open": "long ETH $55,744, long SOL $40,167"
+  },
+  {
+   "wallet": "4Rtc...Ftti",
+   "status": "probable",
+   "quality": 0.4263,
+   "net_30d": 6814.18,
+   "open_pnl": 0,
+   "round_trips": 27,
+   "active_days": 12,
+   "median_hold_min": 40.6,
+   "persistent": false,
+   "open": "nothing open"
+  },
+  {
+   "wallet": "CSkW...FXXN",
+   "status": "strict",
+   "quality": 0.4162,
+   "net_30d": 2824.26,
+   "open_pnl": -2459.19,
+   "round_trips": 54,
+   "active_days": 29,
+   "median_hold_min": 414.3,
+   "persistent": true,
+   "open": "short SOL $53,190"
+  },
+  {
+   "wallet": "2v1S...yyQq",
+   "status": "probable",
+   "quality": 0.4111,
+   "net_30d": 9594.13,
+   "open_pnl": 0,
+   "round_trips": 5,
+   "active_days": 7,
+   "median_hold_min": 1801.3,
+   "persistent": true,
+   "open": "nothing open"
+  },
+  {
+   "wallet": "DKvu...Ninu",
+   "status": "strict",
+   "quality": 0.4093,
+   "net_30d": 11455.3,
+   "open_pnl": -393.84,
+   "round_trips": 90,
+   "active_days": 26,
+   "median_hold_min": 96.4,
+   "persistent": true,
+   "open": "short SOL $19,613"
+  },
+  {
+   "wallet": "uyyB...wART",
+   "status": "strict",
+   "quality": 0.4087,
+   "net_30d": 64573.66,
+   "open_pnl": 0,
+   "round_trips": 38,
+   "active_days": 19,
+   "median_hold_min": 52.2,
+   "persistent": true,
+   "open": "nothing open"
+  },
+  {
+   "wallet": "EEpT...Nmpj",
+   "status": "strict",
+   "quality": 0.4084,
+   "net_30d": 8091.31,
+   "open_pnl": 0,
+   "round_trips": 10,
+   "active_days": 15,
+   "median_hold_min": 788.6,
+   "persistent": true,
+   "open": "nothing open"
+  },
+  {
+   "wallet": "UQ61...Zqu1",
+   "status": "probable",
+   "quality": 0.4078,
+   "net_30d": 1565.64,
+   "open_pnl": 0,
+   "round_trips": 24,
+   "active_days": 11,
+   "median_hold_min": 175.8,
+   "persistent": true,
+   "open": "nothing open"
+  },
+  {
+   "wallet": "GiVc...LHz5",
+   "status": "probable",
+   "quality": 0.4061,
+   "net_30d": 84077.76,
+   "open_pnl": -10498.25,
+   "round_trips": 8,
+   "active_days": 27,
+   "median_hold_min": 1329.7,
+   "persistent": true,
+   "open": "short SOL $348,708"
+  },
+  {
+   "wallet": "Hzdi...hLvL",
+   "status": "strict",
+   "quality": 0.4017,
+   "net_30d": 19221.44,
+   "open_pnl": 613.57,
+   "round_trips": 18,
+   "active_days": 15,
+   "median_hold_min": 774.7,
+   "persistent": true,
+   "open": "short BTC $59,152"
+  },
+  {
+   "wallet": "5Ek7...nMk5",
+   "status": "strict",
+   "quality": 0.4006,
+   "net_30d": 1657.68,
+   "open_pnl": 0,
+   "round_trips": 36,
+   "active_days": 12,
+   "median_hold_min": 30.3,
+   "persistent": true,
+   "open": "nothing open"
+  }
+ ]
+}

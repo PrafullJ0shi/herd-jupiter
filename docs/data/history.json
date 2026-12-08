@@ -1,0 +1,26 @@
+[
+ {
+  "t": 1796733318,
+  "SOL": {
+   "label": "WAIT",
+   "score": 8.8,
+   "herd_long_share_wallets": 0.4828,
+   "open_long_share_usd": 0.8551,
+   "price": 60.305861
+  },
+  "BTC": {
+   "label": "WAIT",
+   "score": 8.6,
+   "herd_long_share_wallets": 0.3333,
+   "open_long_share_usd": 0.6545,
+   "price": 47753.21881175
+  },
+  "ETH": {
+   "label": "WAIT",
+   "score": 14.9,
+   "herd_long_share_wallets": 0.6,
+   "open_long_share_usd": 0.6974,
+   "price": 1455.17459871
+  }
+ }
+]
