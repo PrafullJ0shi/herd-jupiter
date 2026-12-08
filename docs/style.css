@@ -17,7 +17,7 @@ table{border-collapse:collapse;font:400 13px/1.4 "IBM Plex Sans",system-ui,sans-
 th{background:var(--paper2);font-weight:500;text-align:right;padding:8px;border-bottom:1px solid var(--rule);white-space:nowrap}
 td{text-align:right;padding:8px;border-bottom:1px solid var(--rule);white-space:nowrap}
 th:first-child,td:first-child,td.l,th.l{text-align:left}
-td.wrapcell{white-space:normal;text-align:left;min-width:16rem}
+td.wrapcell,.wrapcell{white-space:normal;text-align:left;min-width:16rem;display:block}
 .reading{font:600 24px/1 "IBM Plex Sans",system-ui,sans-serif;color:var(--acc)}
 .reading.wait{color:var(--ink)}
 .bar{display:inline-block;width:160px;height:8px;background:var(--ink);vertical-align:middle;margin-right:8px}
@@ -34,3 +34,4 @@ footer{border-top:1px solid var(--rule);padding-top:16px;font:400 13px/1.5 "IBM 
 #live{font:400 13px/1.5 "IBM Plex Sans",system-ui,sans-serif;color:var(--mut)}
 @media (max-width:640px){h1{font-size:32px}main{padding:24px 16px 40px}.figs b{font-size:24px}}
 @media (prefers-color-scheme:dark){:root{--paper:#141311;--paper2:#1E1C19;--ink:#EFEAE0;--mut:#A9A398;--rule:#3A3731;--acc:#E2486E}}
+section h2:not(:first-child){margin-top:40px}

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://prafullj0shi.github.io/herd-jupiter/sitemap.xml
