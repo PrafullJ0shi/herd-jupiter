@@ -17,6 +17,11 @@ for k in ["SOL", "BTC", "ETH"]:
     b = d["herd_open"][k]; o = u["markets"][k]; x = m[k]
     hl = f"{b['wallets_long']} long / {b['wallets_short']} short wallets, {b['long_share_usd'] * 100:.0f}% of notional long" if b["long_share_usd"] is not None else "no screened holders"
     L.append(f"| {k} | Reading **{x['label']}** ({x['score']:+.1f}, {x['inputs_with_data']} of {x['inputs_total']} inputs). Screened: {hl}. Every open wallet: {o['wallets_long']:,} long / {o['wallets_short']:,} short, {o['long_share_usd'] * 100:.0f}% of notional long |")
+fb = d.get("fresh_blood")
+if fb: L.append(f"| New money | of {fb['active_24h']:,} wallets active in the 24 hours before the chain read, {fb['new_wallets']:,} had never traded Jupiter Perps before |")
+dr = d.get("drift")
+if dr and dr.get("wallets_also_on_jupiter") is not None:
+    L.append(f"| Drift (not screened yet) | {dr['wallets_ever']:,} wallets, {dr['wallets_with_open_perp']:,} with an open perp position; {dr['wallets_also_on_jupiter']:,} also on Jupiter; {u['wallets_ever'] + dr['wallets_ever'] - dr['wallets_also_on_jupiter']:,} unique wallets across both |")
 c = d["concentration"]
 L.append(f"| Concentration | top 1% of open wallets hold {c['top1pct_share'] * 100:.0f}% of open notional, top 10% hold {c['top10pct_share'] * 100:.0f}%; {c['wallets_for_half']:,} wallets hold half |")
 r = open(os.path.join(ROOT, "README.md")).read()

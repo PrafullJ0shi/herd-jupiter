@@ -31,7 +31,7 @@ It is read-only: public data, no keys, no wallet connection, no orders, no backe
 ## Live numbers
 
 <!--STATS-->
-Built 8 Dec 2026, 12:56 UTC from the files in `docs/data/`. Chain read 8 Dec 2026, 12:15 UTC.
+Built 8 Dec 2026, 13:11 UTC from the files in `docs/data/`. Chain read 8 Dec 2026, 12:15 UTC.
 
 | Measure | Value |
 |---|---|
@@ -40,9 +40,11 @@ Built 8 Dec 2026, 12:56 UTC from the files in `docs/data/`. Chain read 8 Dec 202
 | Wallets active in 30 days / 7 days / 24 hours | 18,600 / 11,235 / 2,303 |
 | Screen (wallets read: 19,279) | stage A failed 16,466, stage B failed 1,598, stage C failed 1,084; **73 strict + 58 probable** real traders |
 | Screened traders holding a position now | 36 of 131 (66 of the 131 were in profit in both halves of the 30 days) |
-| SOL | Reading **WAIT** (+4.4, 14 of 14 inputs). Screened: 14 long / 15 short wallets, 30% of notional long. Every open wallet: 2,254 long / 493 short, 86% of notional long |
-| BTC | Reading **WAIT** (+2.9, 14 of 14 inputs). Screened: 5 long / 10 short wallets, 48% of notional long. Every open wallet: 1,079 long / 366 short, 65% of notional long |
-| ETH | Reading **WAIT** (+14.6, 10 of 14 inputs). Screened: 3 long / 2 short wallets, 90% of notional long. Every open wallet: 356 long / 105 short, 70% of notional long |
+| SOL | Reading **WAIT** (+8.2, 14 of 14 inputs). Screened: 14 long / 15 short wallets, 30% of notional long. Every open wallet: 2,254 long / 493 short, 86% of notional long |
+| BTC | Reading **WAIT** (+3.8, 14 of 14 inputs). Screened: 5 long / 10 short wallets, 48% of notional long. Every open wallet: 1,079 long / 366 short, 65% of notional long |
+| ETH | Reading **WAIT** (+16.7, 10 of 14 inputs). Screened: 3 long / 2 short wallets, 90% of notional long. Every open wallet: 356 long / 105 short, 70% of notional long |
+| New money | of 2,303 wallets active in the 24 hours before the chain read, 139 had never traded Jupiter Perps before |
+| Drift (not screened yet) | 182,583 wallets, 4,444 with an open perp position; 40,846 also on Jupiter; 574,880 unique wallets across both |
 | Concentration | top 1% of open wallets hold 49% of open notional, top 10% hold 85%; 42 wallets hold half |
 <!--/STATS-->
 

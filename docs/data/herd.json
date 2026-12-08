@@ -1,7 +1,91 @@
 {
- "built_at": 1796734580,
- "fresh_blood": null,
- "drift": null,
+ "built_at": 1796735496,
+ "fresh_blood": {
+  "read_at": 1796732130,
+  "active_24h": 2303,
+  "touched_only_in_24h": 478,
+  "new_wallets": 139,
+  "unknown": 0,
+  "returning": 2164,
+  "new_open_now": 48,
+  "new_open_usd": 3747271,
+  "new_markets": {
+   "SOL": {
+    "wallets": 31,
+    "wallets_long": 25,
+    "wallets_short": 6,
+    "long_usd": 908121,
+    "short_usd": 2268,
+    "count_lean": 0.6129,
+    "usd_lean": 0.995,
+    "long_share_wallets": 0.8065,
+    "long_share_usd": 0.9975
+   },
+   "BTC": {
+    "wallets": 21,
+    "wallets_long": 10,
+    "wallets_short": 11,
+    "long_usd": 10477,
+    "short_usd": 2826183,
+    "count_lean": -0.0476,
+    "usd_lean": -0.9926,
+    "long_share_wallets": 0.4762,
+    "long_share_usd": 0.0037
+   },
+   "ETH": {
+    "wallets": 2,
+    "wallets_long": 0,
+    "wallets_short": 2,
+    "long_usd": 0,
+    "short_usd": 221,
+    "count_lean": -1.0,
+    "usd_lean": -1.0,
+    "long_share_wallets": 0.0,
+    "long_share_usd": 0.0
+   }
+  }
+ },
+ "drift": {
+  "slices_read": 256,
+  "user_accounts": 206984,
+  "wallets_ever": 182583,
+  "non_idle_accounts_read": 44884,
+  "open_perp_positions": 6890,
+  "open_positions_other_markets": 2699,
+  "wallets_with_open_perp": 4444,
+  "prices_binance": {
+   "SOL": 60.03,
+   "BTC": 47464.8,
+   "ETH": 1448.43
+  },
+  "markets": {
+   "SOL": {
+    "open_wallets": 2603,
+    "wallets_long": 1699,
+    "wallets_short": 903,
+    "long_usd": 22076664,
+    "short_usd": 23342622,
+    "long_share_usd": 0.4861
+   },
+   "BTC": {
+    "open_wallets": 863,
+    "wallets_long": 443,
+    "wallets_short": 418,
+    "long_usd": 11739573,
+    "short_usd": 12351874,
+    "long_share_usd": 0.4873
+   },
+   "ETH": {
+    "open_wallets": 575,
+    "wallets_long": 253,
+    "wallets_short": 322,
+    "long_usd": 5471976,
+    "short_usd": 5565860,
+    "long_share_usd": 0.4957
+   }
+  },
+  "wallets_also_on_jupiter": 40846
+ },
  "label": "paper / untested, not advice",
  "universe": {
   "read_at": 1796732130,
@@ -473,68 +557,68 @@
     "bands": [
      [
       "past or under 2%",
-      565900,
-      40
+      499018,
+      32
      ],
      [
       "2 to 5%",
-      2824026,
-      177
+      2466308,
+      173
      ],
      [
       "5 to 10%",
-      1492366,
-      187
+      1905528,
+      193
      ],
      [
       "10 to 20%",
-      5581439,
-      581
+      5504146,
+      566
      ],
      [
       "20% or more",
-      18138814,
-      1289
+      18227545,
+      1310
      ]
     ],
-    "within5_usd": 3389925,
-    "within10_usd": 4882291
+    "within5_usd": 2965325,
+    "within10_usd": 4870853
    },
    "short": {
     "usd": 4587520,
     "bands": [
      [
       "past or under 2%",
-      168272,
-      19
+      186105,
+      26
      ],
      [
       "2 to 5%",
-      555725,
-      51
+      548876,
+      49
      ],
      [
       "5 to 10%",
-      2113263,
-      84
+      2130751,
+      82
      ],
      [
       "10 to 20%",
-      391957,
+      364522,
       49
      ],
      [
       "20% or more",
-      1358303,
-      326
+      1357265,
+      323
      ]
     ],
-    "within5_usd": 723997,
-    "within10_usd": 2837260
+    "within5_usd": 734982,
+    "within10_usd": 2865733
    },
    "closer": "long",
-   "move_5pct_down_liquidates_usd": 3389925,
-   "move_5pct_up_liquidates_usd": 723997
+   "move_5pct_down_liquidates_usd": 2965325,
+   "move_5pct_up_liquidates_usd": 734982
   },
   "BTC": {
    "long": {
@@ -542,68 +626,68 @@
     "bands": [
      [
       "past or under 2%",
-      377487,
-      17
+      429455,
+      20
      ],
      [
       "2 to 5%",
-      924728,
-      69
+      906096,
+      70
      ],
      [
       "5 to 10%",
-      298037,
-      75
+      272203,
+      76
      ],
      [
       "10 to 20%",
-      1579208,
-      337
+      1605741,
+      339
      ],
      [
       "20% or more",
-      9225581,
-      604
+      9191547,
+      597
      ]
     ],
-    "within5_usd": 1302215,
-    "within10_usd": 1600252
+    "within5_usd": 1335551,
+    "within10_usd": 1607753
    },
    "short": {
     "usd": 6428079,
     "bands": [
      [
       "past or under 2%",
-      1545993,
-      22
+      229620,
+      14
      ],
      [
       "2 to 5%",
-      3559804,
-      69
+      4798227,
+      68
      ],
      [
       "5 to 10%",
-      294425,
-      58
+      366929,
+      65
      ],
      [
       "10 to 20%",
-      178351,
-      49
+      183695,
+      50
      ],
      [
       "20% or more",
-      849506,
-      186
+      849608,
+      187
      ]
     ],
-    "within5_usd": 5105797,
-    "within10_usd": 5400222
+    "within5_usd": 5027847,
+    "within10_usd": 5394776
    },
    "closer": "short",
-   "move_5pct_down_liquidates_usd": 1302215,
-   "move_5pct_up_liquidates_usd": 5105797
+   "move_5pct_down_liquidates_usd": 1335551,
+   "move_5pct_up_liquidates_usd": 5027847
   },
   "ETH": {
    "long": {
@@ -611,13 +695,13 @@
     "bands": [
      [
       "past or under 2%",
-      18809,
-      4
+      22562,
+      6
      ],
      [
       "2 to 5%",
-      151259,
-      22
+      147505,
+      20
      ],
      [
       "5 to 10%",
@@ -626,13 +710,13 @@
      ],
      [
       "10 to 20%",
-      521557,
-      110
+      521855,
+      112
      ],
      [
       "20% or more",
-      747304,
-      195
+      747005,
+      193
      ]
     ],
     "within5_usd": 170068,
@@ -643,23 +727,23 @@
     "bands": [
      [
       "past or under 2%",
-      17835,
-      3
+      2523,
+      1
      ],
      [
       "2 to 5%",
-      93061,
-      8
+      108373,
+      10
      ],
      [
       "5 to 10%",
-      803776,
-      17
+      799804,
+      16
      ],
      [
       "10 to 20%",
-      2517,
-      7
+      6489,
+      8
      ],
      [
       "20% or more",
@@ -668,7 +752,7 @@
      ]
     ],
     "within5_usd": 110896,
-    "within10_usd": 914672
+    "within10_usd": 910700
    },
    "closer": "long",
    "move_5pct_down_liquidates_usd": 170068,
@@ -687,13 +771,13 @@
      ],
      [
       "2 to 5%",
-      680685,
-      5
+      322214,
+      4
      ],
      [
       "5 to 10%",
-      111505,
-      1
+      469977,
+      2
      ],
      [
       "10 to 20%",
@@ -706,7 +790,7 @@
       3
      ]
     ],
-    "within5_usd": 680685,
+    "within5_usd": 322214,
     "within10_usd": 792191
    },
    "short": {
@@ -742,7 +826,7 @@
     "within10_usd": 1669428
    },
    "closer": "long",
-   "move_5pct_down_liquidates_usd": 680685,
+   "move_5pct_down_liquidates_usd": 322214,
    "move_5pct_up_liquidates_usd": 0
   },
   "BTC": {
@@ -756,13 +840,13 @@
      ],
      [
       "2 to 5%",
-      0,
-      0
+      30091,
+      1
      ],
      [
       "5 to 10%",
-      127233,
-      2
+      97142,
+      1
      ],
      [
       "10 to 20%",
@@ -775,7 +859,7 @@
       3
      ]
     ],
-    "within5_usd": 0,
+    "within5_usd": 30091,
     "within10_usd": 127233
    },
    "short": {
@@ -810,8 +894,8 @@
     "within5_usd": 0,
     "within10_usd": 59152
    },
-   "closer": "neither",
-   "move_5pct_down_liquidates_usd": 0,
+   "closer": "long",
+   "move_5pct_down_liquidates_usd": 30091,
    "move_5pct_up_liquidates_usd": 0
   },
   "ETH": {
@@ -886,53 +970,53 @@
  },
  "pool": {
   "SOL": {
-   "guaranteed_usd": 15641470,
-   "global_short_usd": 4901225,
-   "utilization_pct": "7.35"
+   "guaranteed_usd": 16014186,
+   "global_short_usd": 4877952,
+   "utilization_pct": "7.48"
   },
   "ETH": {
-   "guaranteed_usd": 2692695,
-   "global_short_usd": 1402510,
-   "utilization_pct": "6.64"
+   "guaranteed_usd": 2684046,
+   "global_short_usd": 1398946,
+   "utilization_pct": "6.62"
   },
   "BTC": {
-   "guaranteed_usd": 7809278,
-   "global_short_usd": 6488345,
-   "utilization_pct": "15.81"
+   "guaranteed_usd": 7785123,
+   "global_short_usd": 6477233,
+   "utilization_pct": "15.77"
   }
  },
  "pool_info": {
   "SOL": {
-   "longUtilizationPercent": "7.35",
-   "shortUtilizationPercent": "50.41",
+   "longUtilizationPercent": "7.48",
+   "shortUtilizationPercent": "50.39",
    "longBorrowRatePercent": "0.0014",
    "shortBorrowRatePercent": "0.0005",
    "openFeePercent": "0.06"
   },
   "BTC": {
-   "longUtilizationPercent": "15.81",
-   "shortUtilizationPercent": "50.41",
+   "longUtilizationPercent": "15.77",
+   "shortUtilizationPercent": "50.39",
    "longBorrowRatePercent": "0.0014",
    "shortBorrowRatePercent": "0.0005",
    "openFeePercent": "0.06"
   },
   "ETH": {
-   "longUtilizationPercent": "6.64",
-   "shortUtilizationPercent": "50.41",
+   "longUtilizationPercent": "6.62",
+   "shortUtilizationPercent": "50.39",
    "longBorrowRatePercent": "0.0013",
    "shortBorrowRatePercent": "0.0005",
    "openFeePercent": "0.06"
   }
  },
  "prices": {
-  "SOL": 59.84602644,
-  "BTC": 47603.34266915,
-  "ETH": 1449.25615064
+  "SOL": 60.02812437,
+  "BTC": 47468.49426065,
+  "ETH": 1447.985
  },
  "price_change_24h": {
-  "SOL": "-2.723869823094651",
-  "BTC": "1.5159984617534323",
-  "ETH": "-0.93971692750242"
+  "SOL": "-2.206137243904152",
+  "BTC": "1.801685072786156",
+  "ETH": "-0.8230403114287436"
  },
  "live_positions": {
   "read_at": 1796732488,
@@ -1121,15 +1205,15 @@
  "meter": {
   "SOL": {
    "label": "WAIT",
-   "score": 4.4,
-   "raw": 4.4,
+   "score": 8.2,
+   "raw": 8.2,
    "inputs_with_data": 14,
    "inputs_total": 14,
    "high_vol": false,
-   "sigma_1h_24h": 0.00632,
-   "sigma_1h_7d": 0.01259,
-   "atr_1h": 0.7246,
-   "price": 59.84602644,
+   "sigma_1h_24h": 0.00602,
+   "sigma_1h_7d": 0.01257,
+   "atr_1h": 0.6971,
+   "price": 60.02812437,
    "strongest": {
     "name": "Wallets open in 2+ markets",
     "value": 0.809,
@@ -1188,23 +1272,23 @@
     },
     {
      "name": "Notional within 5% of liquidation",
-     "value": -0.648,
-     "detail": "$3,389,925 of longs and $723,997 of shorts; more shorts close to liquidation points up"
+     "value": -0.603,
+     "detail": "$2,965,325 of longs and $734,982 of shorts; more shorts close to liquidation points up"
     },
     {
      "name": "Trend, 1 h",
-     "value": -0.317,
-     "detail": "-0.80% (Binance 1h close)"
+     "value": 0.073,
+     "detail": "+0.18% (Binance 1h close)"
     },
     {
      "name": "Trend, 4 h",
-     "value": 0.0,
-     "detail": "+0.00%"
+     "value": -0.003,
+     "detail": "-0.02%"
     },
     {
      "name": "Trend, 24 h",
-     "value": -0.223,
-     "detail": "-2.75%"
+     "value": -0.121,
+     "detail": "-1.49%"
     }
    ],
    "plan": null,
@@ -1215,15 +1299,15 @@
   },
   "BTC": {
    "label": "WAIT",
-   "score": 2.9,
-   "raw": 2.9,
+   "score": 3.8,
+   "raw": 3.8,
    "inputs_with_data": 14,
    "inputs_total": 14,
    "high_vol": false,
-   "sigma_1h_24h": 0.00623,
-   "sigma_1h_7d": 0.01254,
-   "atr_1h": 567.5087,
-   "price": 47603.34266915,
+   "sigma_1h_24h": 0.00615,
+   "sigma_1h_7d": 0.01253,
+   "atr_1h": 542.4016,
+   "price": 47468.49426065,
    "strongest": {
     "name": "Persistent traders",
     "value": -0.636,
@@ -1282,23 +1366,23 @@
     },
     {
      "name": "Notional within 5% of liquidation",
-     "value": 0.594,
-     "detail": "$1,302,215 of longs and $5,105,797 of shorts; more shorts close to liquidation points up"
+     "value": 0.58,
+     "detail": "$1,335,551 of longs and $5,027,847 of shorts; more shorts close to liquidation points up"
     },
     {
      "name": "Trend, 1 h",
-     "value": -0.191,
-     "detail": "-0.48% (Binance 1h close)"
+     "value": -0.119,
+     "detail": "-0.30% (Binance 1h close)"
     },
     {
      "name": "Trend, 4 h",
-     "value": -0.066,
-     "detail": "-0.33%"
+     "value": -0.016,
+     "detail": "-0.08%"
     },
     {
      "name": "Trend, 24 h",
-     "value": 0.131,
-     "detail": "+1.61%"
+     "value": 0.151,
+     "detail": "+1.85%"
     }
    ],
    "plan": null,
@@ -1309,15 +1393,15 @@
   },
   "ETH": {
    "label": "WAIT",
-   "score": 14.6,
-   "raw": 14.6,
+   "score": 16.7,
+   "raw": 16.7,
    "inputs_with_data": 10,
    "inputs_total": 14,
    "high_vol": false,
-   "sigma_1h_24h": 0.0062,
-   "sigma_1h_7d": 0.01238,
-   "atr_1h": 16.5122,
-   "price": 1449.25615064,
+   "sigma_1h_24h": 0.00611,
+   "sigma_1h_7d": 0.01237,
+   "atr_1h": 15.6871,
+   "price": 1447.985,
    "strongest": {
     "name": "Fresh entries, last 60 min",
     "value": 0.914,
@@ -1381,18 +1465,18 @@
     },
     {
      "name": "Trend, 1 h",
-     "value": -0.223,
-     "detail": "-0.55% (Binance 1h close)"
+     "value": -0.059,
+     "detail": "-0.15% (Binance 1h close)"
     },
     {
      "name": "Trend, 4 h",
-     "value": 0.052,
-     "detail": "+0.26%"
+     "value": 0.064,
+     "detail": "+0.32%"
     },
     {
      "name": "Trend, 24 h",
-     "value": -0.078,
-     "detail": "-0.94%"
+     "value": -0.044,
+     "detail": "-0.53%"
     }
    ],
    "plan": null,
