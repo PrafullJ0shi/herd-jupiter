@@ -34,4 +34,4 @@ footer{border-top:1px solid var(--rule);padding-top:16px;font:400 13px/1.5 "IBM 
 #live{font:400 13px/1.5 "IBM Plex Sans",system-ui,sans-serif;color:var(--mut)}
 @media (max-width:640px){h1{font-size:32px}main{padding:24px 16px 40px}.figs b{font-size:24px}}
 @media (prefers-color-scheme:dark){:root{--paper:#141311;--paper2:#1E1C19;--ink:#EFEAE0;--mut:#A9A398;--rule:#3A3731;--acc:#E2486E}}
-section h2:not(:first-child){margin-top:40px}
+.wrap + h2,.figs + h2,.note + h2,.wrap + p + h2{margin-top:40px}
