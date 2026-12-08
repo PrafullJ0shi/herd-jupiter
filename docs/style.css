@@ -1,0 +1,36 @@
+:root{--paper:#F6F2EA;--paper2:#EDE7DA;--ink:#1B1A18;--mut:#5D5A53;--rule:#D2CBBC;--acc:#A3123A}
+*{box-sizing:border-box}
+html{background:var(--paper)}
+body{margin:0;color:var(--ink);font:400 17px/1.55 "Source Serif 4",Georgia,serif}
+main{max-width:64rem;margin:0 auto;padding:40px 24px 64px}
+.col{max-width:44rem}
+h1{font:600 40px/1.1 "Source Serif 4",Georgia,serif;margin:0 0 16px;letter-spacing:-.01em}
+h2{font:600 24px/1.25 "Source Serif 4",Georgia,serif;margin:0 0 8px}
+p{margin:0 0 16px}
+a{color:var(--acc)}
+section{border-top:1px solid var(--rule);padding:24px 0 16px;margin:0}
+.small,.kicker{font:500 11px/1.4 "IBM Plex Sans",system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}
+.kicker{margin:0 0 8px}
+.note{font:400 13px/1.5 "IBM Plex Sans",system-ui,sans-serif;color:var(--mut);margin:8px 0 16px;max-width:44rem}
+.wrap{overflow-x:auto;margin:0 0 8px}
+table{border-collapse:collapse;font:400 13px/1.4 "IBM Plex Sans",system-ui,sans-serif;font-variant-numeric:tabular-nums;width:100%}
+th{background:var(--paper2);font-weight:500;text-align:right;padding:8px;border-bottom:1px solid var(--rule);white-space:nowrap}
+td{text-align:right;padding:8px;border-bottom:1px solid var(--rule);white-space:nowrap}
+th:first-child,td:first-child,td.l,th.l{text-align:left}
+td.wrapcell{white-space:normal;text-align:left;min-width:16rem}
+.reading{font:600 24px/1 "IBM Plex Sans",system-ui,sans-serif;color:var(--acc)}
+.reading.wait{color:var(--ink)}
+.bar{display:inline-block;width:160px;height:8px;background:var(--ink);vertical-align:middle;margin-right:8px}
+.bar i{display:block;height:8px;background:var(--acc)}
+.figs{display:flex;flex-wrap:wrap;gap:24px 40px;margin:16px 0}
+.figs div{min-width:9rem}
+.figs b{display:block;font:600 32px/1.1 "IBM Plex Sans",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.figs span{font:400 13px/1.4 "IBM Plex Sans",system-ui,sans-serif;color:var(--mut)}
+code,.mono{font:400 13px "IBM Plex Mono",monospace}
+.tag{font:500 11px/1 "IBM Plex Sans",sans-serif;letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--acc);color:var(--acc);padding:4px 8px;display:inline-block;margin:0 0 16px}
+nav{font:400 13px/1.8 "IBM Plex Sans",system-ui,sans-serif;margin:0 0 24px}
+nav a{margin-right:16px}
+footer{border-top:1px solid var(--rule);padding-top:16px;font:400 13px/1.5 "IBM Plex Sans",system-ui,sans-serif;color:var(--mut)}
+#live{font:400 13px/1.5 "IBM Plex Sans",system-ui,sans-serif;color:var(--mut)}
+@media (max-width:640px){h1{font-size:32px}main{padding:24px 16px 40px}.figs b{font-size:24px}}
+@media (prefers-color-scheme:dark){:root{--paper:#141311;--paper2:#1E1C19;--ink:#EFEAE0;--mut:#A9A398;--rule:#3A3731;--acc:#E2486E}}
