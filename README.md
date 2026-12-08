@@ -136,6 +136,8 @@ Then open http://localhost:8000. To rebuild the data (about an hour on the free 
 mkdir -p work && cd work
 python3 ../pipeline/fetch_accounts.py && python3 ../pipeline/decode_accounts.py
 python3 ../pipeline/fetch_positions.py && python3 ../pipeline/fetch_trades.py
+python3 ../pipeline/fresh_new.py                                   # new vs returning wallets (needs fresh-cand.json, see METHOD)
+python3 ../pipeline/drift_accounts.py && python3 ../pipeline/drift_decode.py --overlap   # optional: Drift
 cd .. && python3 pipeline/analyse.py work && python3 pipeline/build_site.py && python3 pipeline/make_images.py
 ```
 
@@ -168,7 +170,7 @@ tests/                              Node and Python tests
 - Read 30-day trades for every wallet active in 30 days, not only the ones read so far.
 - Rebuild on a schedule so `history.json` grows, then grade the hash-locked calls after 48 hours.
 - Decode the Increase, Decrease and liquidation events from transactions directly, as a second source next to the trade index.
-- Add Drift (User accounts and its public data API) so the herd covers more than one Solana perps venue.
+- Screen Drift traders too (the Drift universe and open book are read already) so the herd covers more than one Solana perps venue.
 - A preregistered test of the meter once there are enough logged calls.
 
 ## Limits
